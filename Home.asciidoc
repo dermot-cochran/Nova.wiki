@@ -1,3 +1,4 @@
-Welcome to the Nova wiki!
+This is a Python re-implementation of the Nova Algorithm for Machine Learning
 
 https://www.tdcommons.org/dpubs_series/1075/
+
